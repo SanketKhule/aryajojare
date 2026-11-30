@@ -1,0 +1,55 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-label="Customer churn analysis notebook preview">
+  <defs>
+    <radialGradient id="wall" cx="25%" cy="15%" r="95%">
+      <stop offset="0" stop-color="#4C3844"/>
+      <stop offset="1" stop-color="#352530"/>
+    </radialGradient>
+    <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#A4552C" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#A4552C" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#wall)"/>
+  <rect x="52" y="44" width="696" height="412" rx="24" fill="#F2EEE9"/>
+  <path d="M52 68a24 24 0 0 1 24-24h648a24 24 0 0 1 24 24v26H52z" fill="#E8E1DA"/>
+  <circle cx="80" cy="69" r="5" fill="#A4552C"/>
+  <circle cx="98" cy="69" r="5" fill="#C4B0B0"/>
+  <circle cx="116" cy="69" r="5" fill="#7A8670"/>
+  <text x="400" y="73" font-family="Segoe UI, system-ui, sans-serif" font-size="11" fill="#857878" text-anchor="middle">churn-analysis.ipynb Â· exploratory analysis</text>
+  <text x="76" y="104" font-family="Segoe UI, system-ui, sans-serif" font-size="13" font-weight="600" fill="#1A1818">Customer churn</text>
+  <text x="724" y="104" font-family="ui-monospace, Consolas, monospace" font-size="8" fill="#857878" text-anchor="end">PYTHON Â· PANDAS</text>
+  <rect x="76" y="122" width="300" height="24" rx="7" fill="#EAE3DC"/>
+  <text x="88" y="138" font-family="ui-monospace, Consolas, monospace" font-size="9" fill="#857878">df.groupby("contract").churn.mean()</text>
+  <rect x="76" y="166" width="200" height="64" rx="12" fill="#EAE3DC"/>
+  <text x="92" y="188" font-family="ui-monospace, Consolas, monospace" font-size="8" letter-spacing="1.2" fill="#857878">CHURN RATE</text>
+  <text x="92" y="214" font-family="Segoe UI, system-ui, sans-serif" font-size="21" font-weight="600" fill="#1A1818">26.5%</text>
+  <rect x="292" y="166" width="200" height="64" rx="12" fill="#EAE3DC"/>
+  <text x="308" y="188" font-family="ui-monospace, Consolas, monospace" font-size="8" letter-spacing="1.2" fill="#857878">CUSTOMERS</text>
+  <text x="308" y="214" font-family="Segoe UI, system-ui, sans-serif" font-size="21" font-weight="600" fill="#1A1818">7,043</text>
+  <rect x="508" y="166" width="210" height="64" rx="12" fill="#4A3540"/>
+  <text x="524" y="188" font-family="ui-monospace, Consolas, monospace" font-size="8" letter-spacing="1.2" fill="#C4B0B0">TENURE RISK</text>
+  <text x="524" y="214" font-family="Segoe UI, system-ui, sans-serif" font-size="21" font-weight="600" fill="#F2EEE9">1â€“6 mo</text>
+  <rect x="76" y="248" width="416" height="190" rx="14" fill="#EAE3DC"/>
+  <text x="94" y="274" font-family="Segoe UI, system-ui, sans-serif" font-size="11" font-weight="600" fill="#1A1818">Churn probability by tenure</text>
+  <path d="M110 412 L158 398 L206 378 L254 384 L302 350 L350 354 L398 328 L446 334 L474 316 L474 412 Z" fill="url(#area)"/>
+  <path d="M110 412 L158 398 L206 378 L254 384 L302 350 L350 354 L398 328 L446 334 L474 316" fill="none" stroke="#A4552C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="398" cy="328" r="4" fill="#A4552C"/>
+  <circle cx="398" cy="328" r="9" fill="#A4552C" opacity="0.16"/>
+  <line x1="94" y1="412" x2="474" y2="412" stroke="#BFB5AC"/>
+  <line x1="94" y1="366" x2="474" y2="366" stroke="#D9D1CB" stroke-dasharray="2 5"/>
+  <line x1="94" y1="320" x2="474" y2="320" stroke="#D9D1CB" stroke-dasharray="2 5"/>
+  <text x="110" y="426" font-family="ui-monospace, Consolas, monospace" font-size="7" fill="#857878">0</text>
+  <text x="254" y="426" font-family="ui-monospace, Consolas, monospace" font-size="7" fill="#857878" text-anchor="middle">24</text>
+  <text x="398" y="426" font-family="ui-monospace, Consolas, monospace" font-size="7" fill="#857878" text-anchor="middle">48</text>
+  <text x="474" y="426" font-family="ui-monospace, Consolas, monospace" font-size="7" fill="#857878" text-anchor="end">72 mo</text>
+  <rect x="508" y="248" width="210" height="190" rx="14" fill="#22304A"/>
+  <text x="526" y="274" font-family="Segoe UI, system-ui, sans-serif" font-size="11" font-weight="600" fill="#E8E4E0">Contract mix</text>
+  <circle cx="613" cy="330" r="38" fill="none" stroke="#3A4A68" stroke-width="11"/>
+  <circle cx="613" cy="330" r="38" fill="none" stroke="#A4552C" stroke-width="11" stroke-dasharray="75 164" stroke-linecap="round" transform="rotate(-90 613 330)"/>
+  <circle cx="613" cy="330" r="38" fill="none" stroke="#97A38B" stroke-width="11" stroke-dasharray="52 187" stroke-linecap="round" transform="rotate(53 613 330)"/>
+  <text x="613" y="334" font-family="Segoe UI, system-ui, sans-serif" font-size="14" font-weight="600" fill="#E8E4E0" text-anchor="middle">55%</text>
+  <circle cx="530" cy="396" r="4" fill="#A4552C"/>
+  <text x="540" y="399" font-family="Segoe UI, system-ui, sans-serif" font-size="8.5" fill="#E8E4E0" opacity="0.8">Month-to-month</text>
+  <circle cx="530" cy="414" r="4" fill="#97A38B"/>
+  <text x="540" y="417" font-family="Segoe UI, system-ui, sans-serif" font-size="8.5" fill="#E8E4E0" opacity="0.8">One and two year</text>
+</svg>

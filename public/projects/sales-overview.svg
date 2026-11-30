@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-label="Sales overview dashboard preview">
+  <defs>
+    <radialGradient id="wall" cx="80%" cy="12%" r="95%">
+      <stop offset="0" stop-color="#77826D"/>
+      <stop offset="1" stop-color="#586051"/>
+    </radialGradient>
+    <linearGradient id="bar" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#A4552C"/>
+      <stop offset="1" stop-color="#C17848"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#wall)"/>
+  <rect x="52" y="44" width="696" height="412" rx="24" fill="#F2EEE9"/>
+  <path d="M52 68a24 24 0 0 1 24-24h648a24 24 0 0 1 24 24v26H52z" fill="#E8E1DA"/>
+  <circle cx="80" cy="69" r="5" fill="#22304A"/>
+  <circle cx="98" cy="69" r="5" fill="#C4B0B0"/>
+  <circle cx="116" cy="69" r="5" fill="#A4552C"/>
+  <text x="400" y="73" font-family="Segoe UI, system-ui, sans-serif" font-size="11" fill="#857878" text-anchor="middle">sales-overview · power bi report</text>
+  <text x="76" y="102" font-family="Segoe UI, system-ui, sans-serif" font-size="13" font-weight="600" fill="#1A1818">Sales overview</text>
+  <rect x="620" y="86" width="104" height="24" rx="12" fill="#EAE3DC"/>
+  <circle cx="636" cy="98" r="3" fill="#7A8670"/>
+  <text x="646" y="101" font-family="ui-monospace, Consolas, monospace" font-size="7.5" fill="#857878">FY 2025 · ALL</text>
+  <rect x="76" y="122" width="152" height="76" rx="12" fill="#22304A"/>
+  <text x="92" y="144" font-family="ui-monospace, Consolas, monospace" font-size="8" letter-spacing="1.2" fill="#C4B0B0">TOTAL SALES</text>
+  <text x="92" y="172" font-family="Segoe UI, system-ui, sans-serif" font-size="22" font-weight="600" fill="#F2EEE9">₹42.8L</text>
+  <text x="92" y="188" font-family="ui-monospace, Consolas, monospace" font-size="7.5" fill="#97A38B">+12.4% YoY</text>
+  <rect x="240" y="122" width="152" height="76" rx="12" fill="#EAE3DC"/>
+  <text x="256" y="144" font-family="ui-monospace, Consolas, monospace" font-size="8" letter-spacing="1.2" fill="#857878">PROFIT</text>
+  <text x="256" y="172" font-family="Segoe UI, system-ui, sans-serif" font-size="22" font-weight="600" fill="#1A1818">₹9.6L</text>
+  <text x="256" y="188" font-family="ui-monospace, Consolas, monospace" font-size="7.5" fill="#7A8670">+8.1% YoY</text>
+  <rect x="404" y="122" width="152" height="76" rx="12" fill="#EAE3DC"/>
+  <text x="420" y="144" font-family="ui-monospace, Consolas, monospace" font-size="8" letter-spacing="1.2" fill="#857878">ORDERS</text>
+  <text x="420" y="172" font-family="Segoe UI, system-ui, sans-serif" font-size="22" font-weight="600" fill="#1A1818">1,284</text>
+  <text x="420" y="188" font-family="ui-monospace, Consolas, monospace" font-size="7.5" fill="#A4552C">−2.3% vs LY</text>
+  <rect x="568" y="122" width="156" height="76" rx="12" fill="#4A3540"/>
+  <text x="584" y="144" font-family="ui-monospace, Consolas, monospace" font-size="8" letter-spacing="1.2" fill="#C4B0B0">AVG ORDER</text>
+  <text x="584" y="172" font-family="Segoe UI, system-ui, sans-serif" font-size="22" font-weight="600" fill="#F2EEE9">₹3,336</text>
+  <rect x="76" y="214" width="422" height="224" rx="14" fill="#EAE3DC"/>
+  <text x="94" y="242" font-family="Segoe UI, system-ui, sans-serif" font-size="11" font-weight="600" fill="#1A1818">Revenue by month</text>
+  <text x="94" y="258" font-family="ui-monospace, Consolas, monospace" font-size="7.5" fill="#857878">JAN — DEC 2025</text>
+  <line x1="94" y1="276" x2="484" y2="276" stroke="#D9D1CB" stroke-dasharray="2 5"/>
+  <line x1="94" y1="324" x2="484" y2="324" stroke="#D9D1CB" stroke-dasharray="2 5"/>
+  <line x1="94" y1="372" x2="484" y2="372" stroke="#D9D1CB" stroke-dasharray="2 5"/>
+  <line x1="94" y1="420" x2="484" y2="420" stroke="#BFB5AC"/>
+  <rect x="104" y="352" width="22" height="68" rx="5" fill="url(#bar)"/>
+  <rect x="136" y="336" width="22" height="84" rx="5" fill="#22304A"/>
+  <rect x="168" y="366" width="22" height="54" rx="5" fill="#C4B0B0"/>
+  <rect x="200" y="308" width="22" height="112" rx="5" fill="url(#bar)"/>
+  <rect x="232" y="342" width="22" height="78" rx="5" fill="#22304A"/>
+  <rect x="264" y="296" width="22" height="124" rx="5" fill="url(#bar)"/>
+  <rect x="296" y="320" width="22" height="100" rx="5" fill="#C4B0B0"/>
+  <rect x="328" y="286" width="22" height="134" rx="5" fill="url(#bar)"/>
+  <rect x="360" y="312" width="22" height="108" rx="5" fill="#22304A"/>
+  <rect x="392" y="270" width="22" height="150" rx="5" fill="url(#bar)"/>
+  <rect x="424" y="302" width="22" height="118" rx="5" fill="#C4B0B0"/>
+  <rect x="456" y="254" width="22" height="166" rx="5" fill="#A4552C"/>
+  <text x="115" y="436" font-family="ui-monospace, Consolas, monospace" font-size="7" fill="#857878" text-anchor="middle">J</text>
+  <text x="211" y="436" font-family="ui-monospace, Consolas, monospace" font-size="7" fill="#857878" text-anchor="middle">A</text>
+  <text x="307" y="436" font-family="ui-monospace, Consolas, monospace" font-size="7" fill="#857878" text-anchor="middle">J</text>
+  <text x="403" y="436" font-family="ui-monospace, Consolas, monospace" font-size="7" fill="#857878" text-anchor="middle">O</text>
+  <text x="467" y="436" font-family="ui-monospace, Consolas, monospace" font-size="7" fill="#857878" text-anchor="middle">D</text>
+  <rect x="514" y="214" width="210" height="224" rx="14" fill="#22304A"/>
+  <text x="532" y="242" font-family="Segoe UI, system-ui, sans-serif" font-size="11" font-weight="600" fill="#E8E4E0">Sales by region</text>
+  <text x="532" y="258" font-family="ui-monospace, Consolas, monospace" font-size="7.5" fill="#C4B0B0">SHARE OF TOTAL</text>
+  <text x="532" y="288" font-family="Segoe UI, system-ui, sans-serif" font-size="9" fill="#E8E4E0" opacity="0.82">West</text>
+  <text x="706" y="288" font-family="ui-monospace, Consolas, monospace" font-size="8" fill="#E8E4E0" text-anchor="end">38%</text>
+  <rect x="532" y="296" width="174" height="6" rx="3" fill="#3A4A68"/>
+  <rect x="532" y="296" width="66" height="6" rx="3" fill="#C17848"/>
+  <text x="532" y="326" font-family="Segoe UI, system-ui, sans-serif" font-size="9" fill="#E8E4E0" opacity="0.82">South</text>
+  <text x="706" y="326" font-family="ui-monospace, Consolas, monospace" font-size="8" fill="#E8E4E0" text-anchor="end">27%</text>
+  <rect x="532" y="334" width="174" height="6" rx="3" fill="#3A4A68"/>
+  <rect x="532" y="334" width="47" height="6" rx="3" fill="#97A38B"/>
+  <text x="532" y="364" font-family="Segoe UI, system-ui, sans-serif" font-size="9" fill="#E8E4E0" opacity="0.82">North</text>
+  <text x="706" y="364" font-family="ui-monospace, Consolas, monospace" font-size="8" fill="#E8E4E0" text-anchor="end">21%</text>
+  <rect x="532" y="372" width="174" height="6" rx="3" fill="#3A4A68"/>
+  <rect x="532" y="372" width="37" height="6" rx="3" fill="#C4B0B0"/>
+  <text x="532" y="402" font-family="Segoe UI, system-ui, sans-serif" font-size="9" fill="#E8E4E0" opacity="0.82">East</text>
+  <text x="706" y="402" font-family="ui-monospace, Consolas, monospace" font-size="8" fill="#E8E4E0" text-anchor="end">14%</text>
+  <rect x="532" y="410" width="174" height="6" rx="3" fill="#3A4A68"/>
+  <rect x="532" y="410" width="24" height="6" rx="3" fill="#7A8670"/>
+</svg>

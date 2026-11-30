@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-label="Student performance dashboard preview">
+  <defs>
+    <radialGradient id="wall" cx="70%" cy="18%" r="90%">
+      <stop offset="0" stop-color="#2C3D5C"/>
+      <stop offset="1" stop-color="#1B2740"/>
+    </radialGradient>
+    <linearGradient id="barA" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#7A8670"/>
+      <stop offset="1" stop-color="#97A38B"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#wall)"/>
+  <rect x="52" y="44" width="696" height="412" rx="24" fill="#F2EEE9"/>
+  <path d="M52 68a24 24 0 0 1 24-24h648a24 24 0 0 1 24 24v26H52z" fill="#E8E1DA"/>
+  <circle cx="80" cy="69" r="5" fill="#C4B0B0"/>
+  <circle cx="98" cy="69" r="5" fill="#D9C6B2"/>
+  <circle cx="116" cy="69" r="5" fill="#7A8670"/>
+  <text x="400" y="73" font-family="Segoe UI, system-ui, sans-serif" font-size="11" fill="#857878" text-anchor="middle">student-performance · academic year 2025</text>
+  <rect x="52" y="94" width="138" height="362" fill="#22304A"/>
+  <path d="M52 432h138v0a24 24 0 0 1-24 24H76a24 24 0 0 1-24-24z" fill="#22304A"/>
+  <text x="76" y="126" font-family="ui-monospace, Consolas, monospace" font-size="9" letter-spacing="2.4" fill="#C4B0B0">ARYA / ANALYTICS</text>
+  <rect x="76" y="146" width="90" height="24" rx="8" fill="#E8E4E0"/>
+  <text x="88" y="162" font-family="Segoe UI, system-ui, sans-serif" font-size="10" fill="#22304A">Overview</text>
+  <text x="88" y="196" font-family="Segoe UI, system-ui, sans-serif" font-size="10" fill="#E8E4E0" opacity="0.62">Students</text>
+  <text x="88" y="224" font-family="Segoe UI, system-ui, sans-serif" font-size="10" fill="#E8E4E0" opacity="0.62">Subjects</text>
+  <text x="88" y="252" font-family="Segoe UI, system-ui, sans-serif" font-size="10" fill="#E8E4E0" opacity="0.62">Attendance</text>
+  <text x="88" y="280" font-family="Segoe UI, system-ui, sans-serif" font-size="10" fill="#E8E4E0" opacity="0.62">Reports</text>
+  <rect x="76" y="396" width="90" height="30" rx="15" fill="#F2EEE9" opacity="0.1"/>
+  <circle cx="94" cy="411" r="4" fill="#97A38B"/>
+  <text x="104" y="414" font-family="ui-monospace, Consolas, monospace" font-size="8" fill="#E8E4E0">LIVE DATA</text>
+  <rect x="206" y="108" width="160" height="66" rx="12" fill="#EAE3DC"/>
+  <text x="222" y="130" font-family="ui-monospace, Consolas, monospace" font-size="8" letter-spacing="1.2" fill="#857878">AVG MARKS</text>
+  <text x="222" y="158" font-family="Segoe UI, system-ui, sans-serif" font-size="21" font-weight="600" fill="#1A1818">74.2</text>
+  <rect x="382" y="108" width="160" height="66" rx="12" fill="#EAE3DC"/>
+  <text x="398" y="130" font-family="ui-monospace, Consolas, monospace" font-size="8" letter-spacing="1.2" fill="#857878">ATTENDANCE</text>
+  <text x="398" y="158" font-family="Segoe UI, system-ui, sans-serif" font-size="21" font-weight="600" fill="#1A1818">92%</text>
+  <rect x="558" y="108" width="160" height="66" rx="12" fill="#EAE3DC"/>
+  <text x="574" y="130" font-family="ui-monospace, Consolas, monospace" font-size="8" letter-spacing="1.2" fill="#857878">PASS RATIO</text>
+  <text x="574" y="158" font-family="Segoe UI, system-ui, sans-serif" font-size="21" font-weight="600" fill="#1A1818">8 in 9</text>
+  <rect x="206" y="190" width="322" height="266" rx="14" fill="#EAE3DC"/>
+  <text x="224" y="216" font-family="Segoe UI, system-ui, sans-serif" font-size="12" font-weight="600" fill="#1A1818">Average marks by subject</text>
+  <text x="224" y="232" font-family="ui-monospace, Consolas, monospace" font-size="8" fill="#857878">TERM 1 — TERM 2</text>
+  <line x1="224" y1="246" x2="510" y2="246" stroke="#D9D1CB"/>
+  <line x1="224" y1="290" x2="510" y2="290" stroke="#D9D1CB" stroke-dasharray="2 5"/>
+  <line x1="224" y1="334" x2="510" y2="334" stroke="#D9D1CB" stroke-dasharray="2 5"/>
+  <line x1="224" y1="378" x2="510" y2="378" stroke="#D9D1CB" stroke-dasharray="2 5"/>
+  <line x1="224" y1="410" x2="510" y2="410" stroke="#BFB5AC"/>
+  <rect x="240" y="352" width="24" height="58" rx="5" fill="url(#barA)"/>
+  <rect x="284" y="312" width="24" height="98" rx="5" fill="#22304A"/>
+  <rect x="328" y="368" width="24" height="42" rx="5" fill="#C4B0B0"/>
+  <rect x="372" y="288" width="24" height="122" rx="5" fill="url(#barA)"/>
+  <rect x="416" y="340" width="24" height="70" rx="5" fill="#22304A"/>
+  <rect x="460" y="304" width="24" height="106" rx="5" fill="#A4552C"/>
+  <text x="252" y="428" font-family="ui-monospace, Consolas, monospace" font-size="7" fill="#857878" text-anchor="middle">MATH</text>
+  <text x="296" y="428" font-family="ui-monospace, Consolas, monospace" font-size="7" fill="#857878" text-anchor="middle">SCI</text>
+  <text x="340" y="428" font-family="ui-monospace, Consolas, monospace" font-size="7" fill="#857878" text-anchor="middle">ENG</text>
+  <text x="384" y="428" font-family="ui-monospace, Consolas, monospace" font-size="7" fill="#857878" text-anchor="middle">COM</text>
+  <text x="428" y="428" font-family="ui-monospace, Consolas, monospace" font-size="7" fill="#857878" text-anchor="middle">HIST</text>
+  <text x="472" y="428" font-family="ui-monospace, Consolas, monospace" font-size="7" fill="#857878" text-anchor="middle">ART</text>
+  <rect x="544" y="190" width="174" height="266" rx="14" fill="#22304A"/>
+  <text x="562" y="216" font-family="Segoe UI, system-ui, sans-serif" font-size="11" font-weight="600" fill="#E8E4E0">Top performers</text>
+  <circle cx="631" cy="292" r="46" fill="none" stroke="#3A4A68" stroke-width="13"/>
+  <circle cx="631" cy="292" r="46" fill="none" stroke="#97A38B" stroke-width="13" stroke-linecap="round" stroke-dasharray="196 289" transform="rotate(-90 631 292)"/>
+  <text x="631" y="290" font-family="Segoe UI, system-ui, sans-serif" font-size="19" font-weight="600" fill="#E8E4E0" text-anchor="middle">68%</text>
+  <text x="631" y="306" font-family="ui-monospace, Consolas, monospace" font-size="7" fill="#C4B0B0" text-anchor="middle">A GRADE</text>
+  <line x1="562" y1="356" x2="700" y2="356" stroke="#3A4A68"/>
+  <circle cx="572" cy="378" r="4" fill="#97A38B"/>
+  <text x="584" y="381" font-family="Segoe UI, system-ui, sans-serif" font-size="9" fill="#E8E4E0" opacity="0.8">Distinction</text>
+  <text x="700" y="381" font-family="ui-monospace, Consolas, monospace" font-size="8" fill="#E8E4E0" text-anchor="end">24</text>
+  <circle cx="572" cy="400" r="4" fill="#C4B0B0"/>
+  <text x="584" y="403" font-family="Segoe UI, system-ui, sans-serif" font-size="9" fill="#E8E4E0" opacity="0.8">First class</text>
+  <text x="700" y="403" font-family="ui-monospace, Consolas, monospace" font-size="8" fill="#E8E4E0" text-anchor="end">31</text>
+  <circle cx="572" cy="422" r="4" fill="#A4552C"/>
+  <text x="584" y="425" font-family="Segoe UI, system-ui, sans-serif" font-size="9" fill="#E8E4E0" opacity="0.8">Needs focus</text>
+  <text x="700" y="425" font-family="ui-monospace, Consolas, monospace" font-size="8" fill="#E8E4E0" text-anchor="end">7</text>
+</svg>
