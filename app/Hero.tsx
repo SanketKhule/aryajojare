@@ -134,10 +134,10 @@ export function Hero() {
             className="absolute inset-x-[14%] top-[3%] hidden h-[62%] rounded-full bg-[radial-gradient(circle_at_center,rgba(217,198,198,0.24),rgba(217,198,198,0)_70%)] blur-2xl dark:block"
           />
           <Image
-            src="/arya.png"
+            src="/arya-portrait.png"
             alt="Arya Jojare, aspiring data analyst"
-            width={1122}
-            height={1402}
+            width={922}
+            height={1152}
             priority
             sizes="(min-width: 1024px) 40vw, 80vw"
             className="relative h-auto w-full object-contain drop-shadow-[0_34px_60px_rgba(58,38,30,0.24)] dark:drop-shadow-[0_34px_60px_rgba(0,0,0,0.65)]"
